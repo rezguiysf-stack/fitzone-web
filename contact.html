@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FITZONE - club de fitness et de sport à Tunis.">
+  <title>Contact & inscription | FITZONE</title>
+  
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="index.html">FIT<span>ZONE</span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Ouvrir le menu">☰ Menu</button>
+    <nav id="mainNav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+  <section class="page-hero"><div class="container"><span class="eyebrow">Rejoignez-nous</span><h1>ON COMMENCE<br><span class="accent">ENSEMBLE ?</span></h1><p>Remplissez le formulaire pour demander des informations ou manifester votre intérêt pour une inscription.</p></div></section>
+  <section class="section"><div class="container">
+    <div class="form-layout">
+      <aside class="contact-panel"><span class="eyebrow">Contact</span><h2>Parlons de vos objectifs.</h2><p>Notre équipe vous accompagnera pour choisir la formule adaptée à vos besoins.</p><p>📍 Tunis, Tunisie</p><p>☎ +216 70 000 000</p><p>✉ <a href="mailto:contact@fitzone.tn">contact@fitzone.tn</a></p><p>🕒 Lun–Ven : 06:00–22:00</p><a class="btn btn-outline" href="https://maps.google.com/?q=Tunis" target="_blank" rel="noopener">Voir sur Google Maps</a></aside>
+      <div>
+        <form id="formContact" novalidate>
+          <h2>Formulaire d'inscription</h2>
+          <p>Les champs marqués sont obligatoires.</p>
+          <div class="form-grid">
+            <div class="field"><label for="nom">Nom *</label><input id="nom" name="nom" type="text" placeholder="Votre nom" required><span class="error" id="erreurNom"></span></div>
+            <div class="field"><label for="prenom">Prénom *</label><input id="prenom" name="prenom" type="text" placeholder="Votre prénom" required><span class="error" id="erreurPrenom"></span></div>
+            <div class="field"><label for="email">E-mail *</label><input id="email" name="email" type="email" placeholder="exemple@email.com" required><span class="error" id="erreurEmail"></span></div>
+            <div class="field"><label for="telephone">Téléphone *</label><input id="telephone" name="telephone" type="tel" placeholder="8 chiffres" required><span class="error" id="erreurTelephone"></span></div>
+            <div class="field"><label for="date">Date de naissance *</label><input id="date" name="date" type="date" required><span class="error" id="erreurDate"></span></div>
+            <div class="field"><label for="age">Âge</label><input id="age" name="age" type="number" min="14" max="99" placeholder="Votre âge"></div>
+            <div class="field full"><label>Genre *</label><div class="choice-row"><label><input type="radio" name="genre" value="Homme"> Homme</label><label><input type="radio" name="genre" value="Femme"> Femme</label><label><input type="radio" name="genre" value="Autre"> Autre</label></div><span class="error" id="erreurGenre"></span></div>
+            <div class="field full"><label>Centres d'intérêt *</label><div class="choice-row"><label><input type="checkbox" name="interets" value="Musculation"> Musculation</label><label><input type="checkbox" name="interets" value="Cardio"> Cardio</label><label><input type="checkbox" name="interets" value="Yoga"> Yoga</label><label><input type="checkbox" name="interets" value="Coaching"> Coaching</label></div><span class="error" id="erreurInterets"></span></div>
+            <div class="field full"><label for="formule">Formule souhaitée</label><select id="formule" name="formule"><option value="Basic">Basic</option><option value="Premium">Premium</option><option value="Coaching">Coaching</option></select></div>
+            <div class="field full"><label for="message">Votre message *</label><textarea id="message" name="message" placeholder="Décrivez vos objectifs (10 à 300 caractères)..." required></textarea><span class="error" id="erreurMessage"></span></div>
+          </div>
+          <button class="btn" type="submit">Valider l'inscription</button>
+          <button class="btn" id="resetForm" type="reset" style="background:#e7e9e2;margin-left:.4rem">Effacer</button>
+        </form>
+      </div>
+    </div>
+    <div class="table-wrap"><h2>Demandes enregistrées</h2><table id="tableResultats"><thead><tr><th>Nom</th><th>Prénom</th><th>E-mail</th><th>Téléphone</th><th>Naissance</th><th>Genre</th><th>Intérêts</th><th>Formule</th><th>Message</th><th>Action</th></tr></thead><tbody id="resultatsBody"></tbody></table></div>
+  </div></section>
+</main>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><a class="logo" href="index.html">FIT<span>ZONE</span></a><p>Un espace pour dépasser vos limites, progresser à votre rythme et construire une meilleure version de vous-même.</p></div>
+      <div><h3>Navigation</h3><ul><li><a href="apropos.html">Notre club</a></li><li><a href="services.html">Nos abonnements</a></li><li><a href="galerie.html">Galerie</a></li><li><a href="contact.html">Inscription</a></li></ul></div>
+      <div><h3>Nous contacter</h3><p>📍 Tunis, Tunisie<br>☎ +216 70 000 000<br>✉ contact@fitzone.tn</p><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a></div>
+    </div>
+    <div class="copyright">© 2026 FITZONE — Projet pédagogique HTML, CSS et JavaScript.</div>
+  </div>
+</footer>
+<script src="js/script.js" defer></script>
+
+</body>
+</html>
